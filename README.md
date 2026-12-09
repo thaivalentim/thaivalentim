@@ -1,4 +1,4 @@
-# Welcome to my GitHub profile! 👋
+# Welcome to my GitHub profile
 
 Firmware Technician at Inatel Competence Center and Computer Engineering undergraduate at Inatel.
 
