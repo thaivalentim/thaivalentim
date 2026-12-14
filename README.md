@@ -1,6 +1,6 @@
 # Welcome to my GitHub profile
 
-Currently I am a Firmware Technician at Inatel Competence Center and Computer Engineering undergraduate at Inatel. I develop firmware for embedded systems using **C**, **Zephyr RTOS**, and **ESP-IDF**, with a strong interest in software architecture, real-time operating systems, device drivers, and low-level programming.
+Currently I am a Firmware Technician at Inatel Competence Center and a Computer Engineering undergraduate at Inatel. I develop firmware for embedded systems using C, Zephyr RTOS, and ESP-IDF, with a strong interest in software architecture, real-time operating systems, device drivers, and low-level programming.
 
 My goal is to build reliable, maintainable, and well-structured embedded software while continuously deepening my understanding of RTOS internals and embedded system design.
 
@@ -41,6 +41,16 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
   <img src="https://img.shields.io/badge/Device%20Tree-555555?style=flat-square" alt="Device Tree" />
 </p>
 
+<p align="left">
+  <img src="https://img.shields.io/badge/GNSS-2E2E2E?style=flat-square" alt="GNSS" />
+  <img src="https://img.shields.io/badge/HIL%20Testing-2E2E2E?style=flat-square" alt="Hardware-in-the-Loop Testing" />
+  <img src="https://img.shields.io/badge/RTOS%20Threads-2E2E2E?style=flat-square" alt="RTOS Threads" />
+  <img src="https://img.shields.io/badge/Message%20Queues-2E2E2E?style=flat-square" alt="Message Queues" />
+  <img src="https://img.shields.io/badge/Semaphores-2E2E2E?style=flat-square" alt="Semaphores" />
+  <img src="https://img.shields.io/badge/GPIO%20Interrupts-2E2E2E?style=flat-square" alt="GPIO Interrupts" />
+  <img src="https://img.shields.io/badge/ADC-2E2E2E?style=flat-square" alt="ADC" />
+</p>
+
 ---
 
 ## Platforms & Hardware
@@ -59,7 +69,11 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
 <p align="left">
   <img src="https://img.shields.io/badge/UART-2E2E2E?style=flat-square" alt="UART" />
   <img src="https://img.shields.io/badge/SPI-2E2E2E?style=flat-square" alt="SPI" />
-  <img src="https://img.shields.io/badge/I²C-2E2E2E?style=flat-square" alt="I2C" />
+  <img src="https://img.shields.io/badge/I%C2%B2C-2E2E2E?style=flat-square" alt="I²C" />
+  <img src="https://img.shields.io/badge/MQTT-2E2E2E?style=flat-square" alt="MQTT" />
+  <img src="https://img.shields.io/badge/NMEA%200183-2E2E2E?style=flat-square" alt="NMEA 0183" />
+  <img src="https://img.shields.io/badge/HTTP-2E2E2E?style=flat-square" alt="HTTP" />
+  <img src="https://img.shields.io/badge/Serial%20Framing%20%2B%20CRC--16-2E2E2E?style=flat-square" alt="Serial framing with CRC-16" />
 </p>
 
 ---
@@ -67,10 +81,17 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
 ## Development Tools
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" />
-  <img src="https://cdn.simpleicons.org/github/black" width="36" alt="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="36" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" alt="Git" title="Git" />
+  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="36" alt="GitHub" title="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" alt="Visual Studio Code" title="Visual Studio Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="36" alt="Bash" title="Bash" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="36" alt="Postman" title="Postman" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="36" alt="npm" title="npm" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/west-2E2E2E?style=flat-square" alt="west" title="Zephyr west" />
+  <img src="https://img.shields.io/badge/Dev%20Containers-2E2E2E?style=flat-square" alt="Dev Containers" title="Dev Containers" />
 </p>
 
 ---
@@ -87,19 +108,18 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
 
 ## Previous Experience
 
-Although my current focus is embedded software development, I also have previous experience with backend development using Node.js, Express, FastAPI, JavaScript, HTML, and CSS, acquired during my Electronics Technician program with emphasis on Systems Development.
+Although my current focus is embedded software, I also have experience in web development. I’ve built REST APIs with Node.js, Express, and FastAPI, used TypeORM and SQLite for data persistence, and implemented JWT-based authentication and password hashing with bcrypt. On the front end, I’ve built reusable React components, used Vite for development, and integrated interfaces with REST APIs. I work with HTML, CSS, and JavaScript too and use layout, typography, and visual hierarchy to guide my interface design.
 
 ---
 
-## 📫 Contact
+## Contact
 
 <p align="center">
   <a href="mailto:thaizavalentim@icloud.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=icloud&logoColor=white" alt="Email"/>
   </a>
 
-  <a href="https://www.linkedin.com/in/tha%C3%ADza-valentim">
+  <a href="https://www.linkedin.com/in/tha%C3%ADza-valentim-aa635435a/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
-
