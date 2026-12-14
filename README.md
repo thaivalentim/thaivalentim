@@ -85,7 +85,7 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="36" height="36" alt="Postman" title="Postman" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="36" height="36" alt="npm" title="npm" />
   <img src="https://cdn.simpleicons.org/developmentcontainers/2753E3" width="36" height="36" alt="Dev Containers" title="Dev Containers" />
-  <img src="https://img.shields.io/badge/west-5B7894?style=for-the-badge" height="28" alt="west" title="west" />
+  <img src="https://docs.zephyrproject.org/latest/_static/images/favicon.png" width="36" height="36" alt="west" title="west" />
 </p>
 
 ---
