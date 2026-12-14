@@ -33,10 +33,10 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
 ## Embedded Systems
 
 <p align="left">
-  <img src="https://docs.zephyrproject.org/latest/_static/images/favicon.png" width="36" height="36" alt="Zephyr RTOS" title="Zephyr RTOS" />
+  <img src="https://img.shields.io/badge/Zephyr%20RTOS-5B7894?style=for-the-badge" height="28" alt="Zephyr RTOS" title="Zephyr RTOS" />
   <img src="https://img.shields.io/badge/FreeRTOS-5B7894?style=for-the-badge" height="28" alt="FreeRTOS" title="FreeRTOS" />
-  <img src="https://api.iconify.design/simple-icons/espressif.svg?color=%23E7352C" width="36" height="36" alt="ESP-IDF" title="ESP-IDF" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cmake/cmake-original.svg" width="36" height="36" alt="CMake" title="CMake" />
+  <img src="https://img.shields.io/badge/ESP--IDF-5B7894?style=for-the-badge" height="28" alt="ESP-IDF" title="ESP-IDF" />
+  <img src="https://img.shields.io/badge/CMake-5B7894?style=for-the-badge" height="28" alt="CMake" title="CMake" />
   <img src="https://img.shields.io/badge/Kconfig-5B7894?style=for-the-badge" height="28" alt="Kconfig" title="Kconfig" />
   <img src="https://img.shields.io/badge/Device%20Tree-5B7894?style=for-the-badge" height="28" alt="Device Tree" title="Device Tree" />
   <img src="https://img.shields.io/badge/GNSS-5B7894?style=for-the-badge" height="28" alt="GNSS" title="GNSS" />
@@ -67,7 +67,7 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
   <img src="https://img.shields.io/badge/UART-5B7894?style=for-the-badge" height="28" alt="UART" title="UART" />
   <img src="https://img.shields.io/badge/SPI-5B7894?style=for-the-badge" height="28" alt="SPI" title="SPI" />
   <img src="https://img.shields.io/badge/I%C2%B2C-5B7894?style=for-the-badge" height="28" alt="I²C" title="I²C" />
-  <img src="https://img.shields.io/badge/I%C2%B2C-5B7894?style=for-the-badge" height="28" alt="MQTT" title="MQTT" />
+  <img src="https://img.shields.io/badge/MQTT-5B7894?style=for-the-badge" height="28" alt="MQTT" title="MQTT" />
   <img src="https://img.shields.io/badge/NMEA%200183-5B7894?style=for-the-badge" height="28" alt="NMEA 0183" title="NMEA 0183" />
   <img src="https://img.shields.io/badge/HTTP-5B7894?style=for-the-badge" height="28" alt="HTTP" title="HTTP" />
   <img src="https://img.shields.io/badge/Serial%20Framing%20%2B%20CRC--16-5B7894?style=for-the-badge" height="28" alt="Serial Framing + CRC-16" title="Serial Framing + CRC-16" />
