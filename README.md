@@ -21,11 +21,11 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
 ## Programming Languages
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="36" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="36" height="36" alt="C" title="C" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="36" height="36" alt="C++" title="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="36" height="36" alt="C#" title="C#" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript" />
 </p>
 
 ---
@@ -33,22 +33,22 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
 ## Embedded Systems
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Zephyr-000000?style=flat-square&logo=zephyrproject&logoColor=white" alt="Zephyr RTOS" />
-  <img src="https://img.shields.io/badge/FreeRTOS-0091BD?style=flat-square" alt="FreeRTOS" />
-  <img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP-IDF" />
-  <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square" alt="CMake" />
-  <img src="https://img.shields.io/badge/Kconfig-444444?style=flat-square" alt="Kconfig" />
-  <img src="https://img.shields.io/badge/Device%20Tree-555555?style=flat-square" alt="Device Tree" />
+  <img src="https://docs.zephyrproject.org/latest/_static/images/favicon.png" width="36" height="36" alt="Zephyr RTOS" title="Zephyr RTOS" />
+  <img src="https://api.iconify.design/lucide/timer.svg?color=%235B7894" width="36" height="36" alt="FreeRTOS" title="FreeRTOS" />
+  <img src="https://api.iconify.design/simple-icons/espressif.svg?color=%23E7352C" width="36" height="36" alt="ESP-IDF" title="ESP-IDF" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cmake/cmake-original.svg" width="36" height="36" alt="CMake" title="CMake" />
+  <img src="https://api.iconify.design/lucide/sliders-horizontal.svg?color=%235B7894" width="36" height="36" alt="Kconfig" title="Kconfig" />
+  <img src="https://api.iconify.design/lucide/list-tree.svg?color=%235B7894" width="36" height="36" alt="Device Tree" title="Device Tree" />
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/GNSS-2E2E2E?style=flat-square" alt="GNSS" />
-  <img src="https://img.shields.io/badge/HIL%20Testing-2E2E2E?style=flat-square" alt="Hardware-in-the-Loop Testing" />
-  <img src="https://img.shields.io/badge/RTOS%20Threads-2E2E2E?style=flat-square" alt="RTOS Threads" />
-  <img src="https://img.shields.io/badge/Message%20Queues-2E2E2E?style=flat-square" alt="Message Queues" />
-  <img src="https://img.shields.io/badge/Semaphores-2E2E2E?style=flat-square" alt="Semaphores" />
-  <img src="https://img.shields.io/badge/GPIO%20Interrupts-2E2E2E?style=flat-square" alt="GPIO Interrupts" />
-  <img src="https://img.shields.io/badge/ADC-2E2E2E?style=flat-square" alt="ADC" />
+  <img src="https://api.iconify.design/lucide/satellite.svg?color=%235B7894" width="36" height="36" alt="GNSS" title="GNSS" />
+  <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%235B7894" width="36" height="36" alt="Hardware-in-the-Loop Testing" title="Hardware-in-the-Loop Testing" />
+  <img src="https://api.iconify.design/lucide/workflow.svg?color=%235B7894" width="36" height="36" alt="RTOS Threads" title="RTOS Threads" />
+  <img src="https://api.iconify.design/lucide/list-ordered.svg?color=%235B7894" width="36" height="36" alt="Message Queues" title="Message Queues" />
+  <img src="https://api.iconify.design/mdi/traffic-light-outline.svg?color=%235B7894" width="36" height="36" alt="Semaphores" title="Semaphores" />
+  <img src="https://api.iconify.design/lucide/zap.svg?color=%235B7894" width="36" height="36" alt="GPIO Interrupts" title="GPIO Interrupts" />
+  <img src="https://api.iconify.design/lucide/audio-waveform.svg?color=%235B7894" width="36" height="36" alt="ADC" title="ADC" />
 </p>
 
 ---
@@ -56,10 +56,10 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
 ## Platforms & Hardware
 
 <p align="left">
-  <img src="https://img.shields.io/badge/ESP32-3E4348?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="36" title="Arduino" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="36" title="Embedded Linux" />
+  <img src="https://api.iconify.design/lucide/cpu.svg?color=%235B7894" width="36" height="36" alt="ESP32" title="ESP32" />
+  <img src="https://api.iconify.design/simple-icons/stmicroelectronics.svg?color=%235070AD" width="36" height="36" alt="STM32" title="STM32" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="36" height="36" alt="Arduino" title="Arduino" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="36" height="36" alt="Embedded Linux" title="Embedded Linux" />
 </p>
 
 ---
@@ -67,13 +67,13 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
 ## Communication Protocols
 
 <p align="left">
-  <img src="https://img.shields.io/badge/UART-2E2E2E?style=flat-square" alt="UART" />
-  <img src="https://img.shields.io/badge/SPI-2E2E2E?style=flat-square" alt="SPI" />
-  <img src="https://img.shields.io/badge/I%C2%B2C-2E2E2E?style=flat-square" alt="I²C" />
-  <img src="https://img.shields.io/badge/MQTT-2E2E2E?style=flat-square" alt="MQTT" />
-  <img src="https://img.shields.io/badge/NMEA%200183-2E2E2E?style=flat-square" alt="NMEA 0183" />
-  <img src="https://img.shields.io/badge/HTTP-2E2E2E?style=flat-square" alt="HTTP" />
-  <img src="https://img.shields.io/badge/Serial%20Framing%20%2B%20CRC--16-2E2E2E?style=flat-square" alt="Serial framing with CRC-16" />
+  <img src="https://api.iconify.design/lucide/arrow-left-right.svg?color=%235B7894" width="36" height="36" alt="UART" title="UART" />
+  <img src="https://api.iconify.design/lucide/network.svg?color=%235B7894" width="36" height="36" alt="SPI" title="SPI" />
+  <img src="https://api.iconify.design/lucide/cable.svg?color=%235B7894" width="36" height="36" alt="I²C" title="I²C" />
+  <img src="https://api.iconify.design/simple-icons/mqtt.svg?color=%23660066" width="36" height="36" alt="MQTT" title="MQTT" />
+  <img src="https://api.iconify.design/lucide/antenna.svg?color=%235B7894" width="36" height="36" alt="NMEA 0183" title="NMEA 0183" />
+  <img src="https://api.iconify.design/lucide/globe.svg?color=%235B7894" width="36" height="36" alt="HTTP" title="HTTP" />
+  <img src="https://api.iconify.design/lucide/shield-check.svg?color=%235B7894" width="36" height="36" alt="Serial Framing + CRC-16" title="Serial Framing + CRC-16" />
 </p>
 
 ---
@@ -81,17 +81,17 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
 ## Development Tools
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" alt="Git" title="Git" />
-  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="36" alt="GitHub" title="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" alt="Visual Studio Code" title="Visual Studio Code" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="36" alt="Bash" title="Bash" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="36" alt="Postman" title="Postman" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="36" alt="npm" title="npm" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git" />
+  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="36" height="36" alt="GitHub" title="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" height="36" alt="Visual Studio Code" title="Visual Studio Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="36" height="36" alt="Bash" title="Bash" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="36" height="36" alt="Postman" title="Postman" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="36" height="36" alt="npm" title="npm" />
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/west-2E2E2E?style=flat-square" alt="west" title="Zephyr west" />
-  <img src="https://img.shields.io/badge/Dev%20Containers-2E2E2E?style=flat-square" alt="Dev Containers" title="Dev Containers" />
+  <img src="https://api.iconify.design/lucide/compass.svg?color=%235B7894" width="36" height="36" alt="west" title="west" />
+  <img src="https://api.iconify.design/lucide/container.svg?color=%235B7894" width="36" height="36" alt="Dev Containers" title="Dev Containers" />
 </p>
 
 ---
@@ -99,9 +99,9 @@ My goal is to build reliable, maintainable, and well-structured embedded softwar
 ## Databases
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="36" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="MongoDB" title="MongoDB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="36" height="36" alt="Firebase" title="Firebase" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="36" height="36" alt="SQLite" title="SQLite" />
 </p>
 
 ---
@@ -116,10 +116,10 @@ Although my current focus is embedded software, I also have experience in web de
 
 <p align="center">
   <a href="mailto:thaizavalentim@icloud.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=icloud&logoColor=white" alt="Email"/>
+    <img src="https://api.iconify.design/lucide/mail.svg?color=%235B7894" width="36" height="36" alt="Email" title="Email" />
   </a>
 
   <a href="https://www.linkedin.com/in/tha%C3%ADza-valentim-aa635435a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://api.iconify.design/mdi/linkedin.svg?color=%235B7894" width="36" height="36" alt="LinkedIn" title="LinkedIn" />
   </a>
 </p>
